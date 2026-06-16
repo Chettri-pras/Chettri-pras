@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Prashant Chettri 👋
 
-<!--
-**Chettri-pras/Chettri-pras** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-Year BSc Computing Student
 
-Here are some ideas to get you started:
+📍 Berlin, Germany
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🇩🇪 German B1.2 (Working towards B2)
+
+## About Me
+
+I am a final-year BSc Computing student based in Berlin, Germany. I am passionate about technology, software development, and continuous learning.
+
+Currently, I am building practical projects, improving my German language skills, and preparing for internship and working student opportunities in Germany.
+
+## Current Goals
+
+- Complete my BSc Computing degree
+- Reach B2 German
+- Build a strong GitHub portfolio
+- Secure an IT internship or Werkstudent position
+
+## Skills
+
+- Python
+- Java
+- SQL
+- HTML
+- CSS
+
+## Projects
+
+🚀 More projects coming soon.
